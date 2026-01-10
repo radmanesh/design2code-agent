@@ -9,6 +9,10 @@ build/
 dist/
 wheels/
 *.egg-info
+.pytest_cache/
+
+# Version file
+src/_version.py
 
 # Virtual environments
 .venv
